@@ -27,6 +27,11 @@ Bron: https://www.nngroup.com/articles/confirmation-dialog/#:~:text=Ultimately%2
 
 
 ## Integreren 
+### De 3 rollen 
+>David
 
+Hierin maak ik een pull request waarin mijn teamgenoten vervolgens op kunnen reageren of dit goedgekeurd kan worden.
+<img width="708" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/0425ed1c-6f67-4945-a0c7-4bdc9fc77065">
 
 ## Testen
+
