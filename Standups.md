@@ -39,6 +39,8 @@ We zijn van plan om tijdens/ na de vakantie vol aan deze taken te gaan werken do
 
 ## 22-12
 
+## 08-1
+Wij zijn bij elkaar gekomen en hebben even gekeken wat er allemaal gedaan moest worden. We hebben op de whiteboard alle DOD's geschreven met een checkbox en hebben op het projectboard gekeken wie waar aan gaat werken de aankomende sprint. Ook hebben wij de team canvas aangemaakt.
 
 ## 10-1
 
@@ -47,6 +49,13 @@ We vertelde vandaag aan elkaar waar iedereen momenteel aan werkt en wat iedereen
 koop: het uitdenken hoe de sorteer functie en filter functie moet maken. 
 
 bereid voor de code/design review maak instructie in de taak van de protestbord zodra de taak in de review kolom is geplaatst. 
+
+## 15-1
+
+We hebben een argumentatie schema gemaakt en moesten samen een checkpoint grip op het project doen met een leraar. David heeft gewerkt aan de 3 rollen optimaliseren taak in het projectboard. Mohamed heeft aan zijn checkpoints gewerkt voor zijn assesment herkansing en mokhtar heeft de repository gecloned op zijn repo gezet zodat wij de projectboard konden overnemen van het vorige project. Ook heeft David een pull request gedaan waarop Mokhtar een user test op heeft gedaan. 
+
+
+
 
 
 
