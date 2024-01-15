@@ -10,19 +10,26 @@ We zijn begonnen met het maken van de Team canvas: https://miro.com/app/board/uX
 ### De 3 rollen bevestiging keuze
 >David
 
+De feedback die ik donderdag 21/12 gekregen heb van de opdrachtgever heb ik hierin verwerkt. De 3 rollen zijn nu gebruiksvriendelijker gemaakt voor de bezoeker;
+
+1. Je krijgt nu in de bevestiging te zien voor welke rol je hebt gekozen
+2. De bevestiging verdwijnt na 4 seconde om afleiding te voorkomen
+3. Je krijgt een animatie te zien die aangeeft hoelang de bevestiging nog te zien is.
+
+**Inspiratie:**
 Wees specifiek en informeer gebruikers over de gevolgen van hun actie. Vraag niet Weet u zeker dat u dit wilt doen? Leg in plaats daarvan uit wat dit is, in gebruikersgerichte termen die gemakkelijk te begrijpen zijn en het waarschijnlijk maken dat de gebruiker een fout herkent.
 
 Bron: https://www.nngroup.com/articles/confirmation-dialog/#:~:text=Ultimately%2C%20though%2C%20I%20think%20the,times%2C%20you%20would%20stop%20reading.
 
 1. 
 
-<img width="440" alt="image" src="https://github.com/modous/lets-jam-webapplicatie/assets/112856021/cab93fb3-4b76-4156-b931-830220fc2777">
+<img width="433" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/d156fda1-827e-4838-a368-2a35486fbc16">
 
 2. 
 
-<img width="439" alt="image" src="https://github.com/modous/lets-jam-webapplicatie/assets/112856021/3efb00b6-bb53-4c75-9591-e4e8332fb793">
+<img width="446" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/74ceaa28-fd3c-491d-a524-5a7028cea00b">
 
-<img width="433" alt="image" src="https://github.com/modous/lets-jam-webapplicatie/assets/112856021/f752c7d5-dc7b-4a1f-a3e7-8996e4435fbd">
+<img width="438" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/75992d93-3d68-4212-8ccf-14b8aea4b728">
 
 
 
@@ -31,6 +38,7 @@ Bron: https://www.nngroup.com/articles/confirmation-dialog/#:~:text=Ultimately%2
 >David
 
 Hierin maak ik een pull request waarin mijn teamgenoten vervolgens op kunnen reageren of dit goedgekeurd kan worden.
+
 <img width="708" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/0425ed1c-6f67-4945-a0c7-4bdc9fc77065">
 
 ## Testen
