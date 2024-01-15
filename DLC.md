@@ -21,11 +21,11 @@ Wees specifiek en informeer gebruikers over de gevolgen van hun actie. Vraag nie
 
 Bron: https://www.nngroup.com/articles/confirmation-dialog/#:~:text=Ultimately%2C%20though%2C%20I%20think%20the,times%2C%20you%20would%20stop%20reading.
 
-1. 
+1. Versie 1
 
 <img width="433" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/d156fda1-827e-4838-a368-2a35486fbc16">
 
-2. 
+2. Versie 2
 
 <img width="446" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/74ceaa28-fd3c-491d-a524-5a7028cea00b">
 
