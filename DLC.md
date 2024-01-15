@@ -5,6 +5,13 @@ We zijn begonnen met het maken van de Team canvas: https://miro.com/app/board/uX
 
 ## Ontwerpen
 
+### filter & sorteer functie
+>Mohamed & David
+
+Mohamed en David hebben een schets gemaakt voor de filter en sorteer functie. Met overleg met de opdrachtgever hebben we een goedkeurig gekregen om verder te gaan naar bouw fase.
+
+<img width="342" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/da9ca56b-6613-4910-84b8-b59df43e7e4e">
+
 ## Bouwen
 
 ### De 3 rollen bevestiging keuze
