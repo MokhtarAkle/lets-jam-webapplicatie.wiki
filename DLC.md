@@ -3,17 +3,6 @@
 
 We zijn begonnen met het maken van de Team canvas: https://miro.com/app/board/uXjVNMqkvNg=/
 
-## Ontwerpen
-
-### filter & sorteer functie
->Mohamed & David
-
-Mohamed en David hebben een schets gemaakt voor de filter en sorteer functie. Met overleg met de opdrachtgever hebben we een goedkeurig gekregen om verder te gaan naar bouw fase.
-
-<img width="342" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/da9ca56b-6613-4910-84b8-b59df43e7e4e">
-
-## Bouwen
-
 ### De 3 rollen bevestiging keuze
 >David
 
@@ -24,7 +13,7 @@ De feedback die ik donderdag 21/12 gekregen heb van de opdrachtgever heb ik hier
 3. Je krijgt een animatie te zien die aangeeft hoelang de bevestiging nog te zien is.
 
 **Inspiratie:**
-Wees specifiek en informeer gebruikers over de gevolgen van hun actie. Vraag niet Weet u zeker dat u dit wilt doen? Leg in plaats daarvan uit wat dit is, in gebruikersgerichte termen die gemakkelijk te begrijpen zijn en het waarschijnlijk maken dat de gebruiker een fout herkent.
+Wees specifiek en informeer gebruikers over de gevolgen van hun actie. Niet vragen Weet u zeker dat u dit wilt doen? Leg in plaats daarvan uit wat dit is, in op de gebruiker gerichte termen die gemakkelijk te begrijpen zijn en het waarschijnlijk maken dat de gebruiker een fout zou herkennen.
 
 Bron: https://www.nngroup.com/articles/confirmation-dialog/#:~:text=Ultimately%2C%20though%2C%20I%20think%20the,times%2C%20you%20would%20stop%20reading.
 
@@ -38,6 +27,17 @@ Bron: https://www.nngroup.com/articles/confirmation-dialog/#:~:text=Ultimately%2
 
 <img width="438" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/75992d93-3d68-4212-8ccf-14b8aea4b728">
 
+
+## Ontwerpen
+
+### filter & sorteer functie
+>Mohamed & David
+
+Mohamed en David hebben een schets gemaakt voor de filter en sorteer functie. Met overleg met de opdrachtgever hebben we een goedkeurig gekregen om verder te gaan naar bouw fase.
+
+<img width="342" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/da9ca56b-6613-4910-84b8-b59df43e7e4e">
+
+## Bouwen
 
 
 ## Integreren 
