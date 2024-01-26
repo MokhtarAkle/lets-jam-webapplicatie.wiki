@@ -32,3 +32,13 @@ https://github.com/MokhtarAkle/lets-jam-webapplicatie/blob/583e31b1111cb1e7fbb87
 ![image](https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/45001009/de5839e8-f93e-4cd8-9447-50f82e68de46)
 ![image](https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/45001009/17a77862-6b97-4e41-b37b-9ab2547da01c)
 
+## Smashing magazine
+
+### A Few Ways CSS Is Easier To Write In 2023 (https://www.smashingmagazine.com/2023/11/few-ways-css-easier-write-2023/)
+In dit artikel van Smashing hebben ze het over verschillende technieken waarmee CSS makkelijker te schrijven is in 2023. Ik heb hier persoonlijk niet veel van gebruikt omdat dit technieken zijn die niet aan de hand komen bij weinig CSS. Wel heb ik gebruik gemaakt van ``ch`` units als een goede manier om text containers te stylen en hun maximale width te selecteren. ``ch`` units zijn gebaseerd op de grootte van een karakter en is dus goed om teksten een leesbare lengte te geven aangezien er een afgesproken ideale lengte is voor tekst.
+
+![image](https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/45001009/6a5612ba-9a60-480b-b4bc-4bcb2bd57d73)
+
+https://github.com/MokhtarAkle/lets-jam-webapplicatie/blob/dc892e4d047b9d6839df1e48d5d12833cc1a3fca/src/lib/atoms/statuslabel.svelte#L69
+https://github.com/MokhtarAkle/lets-jam-webapplicatie/blob/dc892e4d047b9d6839df1e48d5d12833cc1a3fca/src/lib/atoms/statuslabel.svelte#L128
+
