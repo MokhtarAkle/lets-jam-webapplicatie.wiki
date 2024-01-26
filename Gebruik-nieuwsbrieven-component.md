@@ -1,6 +1,20 @@
 Nadat ik feedback had ontvangen tijdens een van mijn asessements dat ik me meer moest betrekken bij front-end, heb ik me opgeschreven bij verschillende front-end gerelateerde nieuwsbrieven. Dit heb ik gedaan omdat het in mijn hoofd de makkelijkste manier is om veel verschillende informatie rondom ontwikkelingen binnen te krijgen zonder hier zelf achter aan te hoeven gaan. Tijdens het maken van mijn component voor sprint 18 heb ik veel informatie uit deze nieuwsbrieven gebruikt voor mijn component.
 
 ## CSS-weekly
+### Issue 571
+In issue 571 (https://css-weekly.com/issue-571/) was er een artikel over web performance dat over veel best-practices en alternatieve tools ging. Veel van de informatie in het artikel hadden we al extensief behandeld en toegepast in eerdere projecten maar de alternatieve tools die aangeboden werden waren wel nieuws. 
+
+Artikel link: https://www.htmhell.dev/adventcalendar/2023/14/?utm_source=CSS-Weekly&utm_campaign=Issue-571&utm_medium=web#look
+
+Het artikel behandeld de verschillende concepten waarop worden getest om de performance van een website te bepalen, verschillende tools om mee te testen en tips om performance te verbeteren. Het meest interessante was de tool webpagetest waarmee je de performance test enorm kan personaliseren.
+
+## https://www.webpagetest.org/
+
+![image](https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/45001009/fb3eba81-70ec-4f3d-86fa-fa5e9492bd47)
+
+Op deze site kan je dingen zoals test-locatie, browser, verbinding type, viewport etc. personaliseren om tests te doen die jouw doelgroep goed omvatten. De resultaten zijn redelijk extensief met de optie om meer informatie te krijgen na betaling maar de gratis aangeboden informatie is ook erg handig en vaak meer extensief dan lighthouse.  
+
+![image](https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/45001009/940bf27b-215f-4953-8ce6-e3907464394d)
 
 ### Issue 574 
 
