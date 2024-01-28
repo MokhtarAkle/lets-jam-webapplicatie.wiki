@@ -53,3 +53,6 @@ Hierin maak ik een pull request waarin mijn teamgenoten vervolgens op kunnen rea
 
 ## Testen
 
+<img width="468" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/c66b2d50-c1a2-40b4-b5f3-4745f4285abd">
+
+<img width="472" alt="image" src="https://github.com/MokhtarAkle/lets-jam-webapplicatie/assets/112856021/5fc46600-74ee-48a7-8ed0-bbdc48aa1dcf">
