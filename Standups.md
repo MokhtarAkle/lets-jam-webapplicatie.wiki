@@ -55,8 +55,8 @@ bereid voor de code/design review maak instructie in de taak van de protestbord 
 We hebben een argumentatie schema gemaakt en moesten samen een checkpoint grip op het project doen met een leraar. David heeft gewerkt aan de 3 rollen optimaliseren taak in het projectboard. Mohamed heeft aan zijn checkpoints gewerkt voor zijn assesment herkansing en mokhtar heeft de repository gecloned op zijn repo gezet zodat wij de projectboard konden overnemen van het vorige project. Ook heeft David een pull request gedaan waarop Mokhtar een user test op heeft gedaan. 
 
 
+## 24-1
 
-
-
+Vandaag hebben we ons voorbereid op de sprint review voor morgen. We hebben voor t laatst aan elkaar laten zien wat we allemaal tot nu toe gemaakt hebben en wat we van plan zijn om te laten zien tijdens de sprint review. Dit zorgt er ook voor dat we beter voorbereid zijn.
 
 
