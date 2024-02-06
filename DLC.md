@@ -79,8 +79,107 @@ Rayan en ik hebben gebaseerd op ons onderzoek designs gemaakt voor het component
 ![Schermafbeelding 2024-01-07 013104](https://github.com/RayanSp/back-to-static-site-generation/assets/112861069/aba9f9eb-d7c1-4a80-9b9a-aefa35ab7d80)
 
 ## Bouwen
+> Mokhtar
 
+Om dit design te implementeren ben ik als eerst gaan werken aan het ontwerp van de labels en de weergave van de reacties knop. Door in het server bestand voor de wensen pagina de query aan te passen, heb ik de reacties uit Hygraph gehaald.
 
+```
+statusUpdates {
+	date
+	comment {
+		text
+		}
+	reaction {
+		text
+		}
+	uid
+	id
+}
+```
+
+Vervolgens heb ik deze data opgehaald en gebruikt in het relevante component, inclusief de lengte van de arrays met comments. 
+
+```
+    <p class="status-update">{statusupdate.comment.text}</p>
+    <div class="comment-viewer">{statusupdate.reaction.length} Reacties...</div>
+```
+
+Door de border-radius aan te passen en een box-shadow toe te voegen heb ik de stijl van de status labels aangepast om een meer moderne look te geven aan het component. Vervolgens heb ik gewerkt aan het toevoegen van een component om de reacties te weergeven, gebaseerd op de eerdere analyse van designs.
+Ik heb hier dus gebruik gemaakt van een verstopt element dat uitklapt onder de status update om de reacties en het form te weergeven.
+
+```
+<div class="comment-hidden comment-style">{#each statusupdate.reaction as reaction}
+        <div class="user-container">
+        </div>
+        <p class="reaction-text">{reaction.text}</p>   
+        {/each}       
+```
+
+Verder heb ik gebruik gemaakt van een simpele classlist functie om het element te verstoppen tot hier op geklikt wordt.
+
+```
+        let commentBar = document.querySelectorAll('.comment-hidden');
+        let commentviewer = document.querySelectorAll('.comment-viewer');
+
+        for(let i = 0; i < commentviewer.length; i++){
+            commentviewer[i].addEventListener('click', ()=>{
+            setTimeout(() =>{commentBar[i].classList.toggle("comment-viewable")}, 1);
+            commentBar[i].classList.toggle("comment-hidden")
+        });
+        }
+```
+
+Nadat ik de reacties had toegevoegd, ben ik bezig geweest met het toevoegen van het personen component aan de reacties. Deze data haal ik wederom op via de CMS en weergeef ik vervolgens met de naam en foto van de persoon.
+
+```
+			personens {
+				beschrijving
+				image {
+				  url
+				}
+				name
+			  }
+```
+
+```
+        <div class="user-container">
+            {#each data.personens as persoon}
+            <div class="img-container"><img src={persoon.image.url}></div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="-1 0 26 26"><path fill="#000" fill-rule="evenodd" d="placeholder"/></svg>
+            <p class="user-name">{persoon.name}</p>
+            {/each}
+        </div>
+```
+
+Ik ben toen gaan werken aan een form waarmee de reacties toegevoegd kunnen worden. De form bestaat uit een textarea, radio input, file input en submit knop. Verder moest ik een rol selectie maken om dit in een reactie te kunnen weergeven, dus heb ik gebruik gemaakt van svg iconen om de verschillende rollen te representeren. 
+
+```
+<form>
+            <textarea class="comment" placeholder="Jouw reactie hier...."></textarea>
+            <p class="role-header">Selecteer je rol:</p>
+            <div id="radio-sorter">
+            <input type="radio" id="option-trekker">
+            <label for="option-trekker"><svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="800" viewBox="0 0 512 512"><path d="placeholder"/></svg>
+            Trekker</label>
+            
+            <input type="radio" id="option-helper">
+            <label for="option-helper"><svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="800" viewBox="placeholder"/></svg>
+            Helper</label>
+
+            <input type="radio" id="option-deler">
+            <label for="option-deler"><svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="-1 0 26 26"><path fill="#000" fill-rule="evenodd" d="placeholder"/></svg>
+            Deler</label>
+        </div>
+
+            <div class="file-input">
+            <input type="file" id="file" name="myfile">
+            <label for="file">Selecteer bestand</label>
+        </div>
+
+            <input type="submit" value="Reageer!" id="submit-confirm">
+
+        </form>
+```
 ## Integreren 
 ### De 3 rollen 
 >David
